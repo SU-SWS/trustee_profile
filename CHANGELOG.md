@@ -1,5 +1,33 @@
 # Trustee Profile
 
+7.1.0
+-------------------------------------------------------------------------------
+969b515b Fix PHPCS file comment errors (#95)
+150991a5 13.2.
+2fe44830 13.2.0
+a6ae29b1 Drupal 11.5 upgrade (#1150)
+c31c1e8b 13.1.0 (#1149)
+4fffcece Label pull requests major, minor or patch from the info.yml version change (#1148)
+9d99f8cd Fix HtmlHooksTest under assertions and flaky local footer tests; stop exposing the Opportunity layout field in GraphQL (#1147)
+03a6a76a Re-exported config
+6442017e update modules & colorbox library (#1146)
+455cdd1c Updated BEF module
+74f903e3 Update person importer configuration for new oauth2 client plugin (#1131)
+d6f7c1b4 D8Core-9103: excluding paths and changing when GA fires (#1143)
+3263d6c7 Update composer.json (#1142)
+3600efec Moved menu_link_weight patch (#1141)
+f25178cf Update composer to include menu link weight patch (#1140)
+0b6c5baa Lock menu_admin_per_menu due to update breaking the UI (#1139)
+a088d26f phpcs fixes (#1138)
+1cc85ff4 D8CORE-9091: allowed site managers access to editoria11y results (#1136)
+8afe48b7 Replace github actions tests with reusable test runner (#1135)
+2a66b62d Remove page manager dependency (#1134)
+f69236d3 D8CORE-9078: Added test for jsonapi event list that is used in the mini-calendar (#1133)
+f2dc740d Added github actions for gitleaks scan (#1132)
+41c616c2 Added exposed filter to events graphql view for filtered lists
+f38bc275 Use config override for person importer
+e80a452c Updated editoria11y config
+
 7.0.2
 -------------------------------------------------------------------------------
 bb61b383 13.0.12
