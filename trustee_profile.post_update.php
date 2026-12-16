@@ -2,7 +2,7 @@
 
 /**
  * @file
- * trustee_profile.install
+ * Post update functions for the trustee_profile profile.
  */
 
 /**
