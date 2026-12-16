@@ -1,4 +1,7 @@
 services:
+  logger.channel.trustee_profile:
+    parent: logger.channel_base
+    arguments: ['trustee_profile']
   plugin.manager.install_tasks:
     class: Drupal\trustee_profile\InstallTaskManager
     parent: default_plugin_manager
