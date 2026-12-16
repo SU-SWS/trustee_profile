@@ -2,9 +2,8 @@
 
 /**
  * @file
- * trustee_profile.install
+ * Install, update and uninstall functions for the trustee_profile profile.
  */
-
 
 use Drupal\field\Entity\FieldStorageConfig;
 
